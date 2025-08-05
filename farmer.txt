@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌐 Complete Health & Wellness Portal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #e0ffe0, #e6e6ff);
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #00c853, #64dd17);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: #ccffcc;
+      padding: 10px;
+    }
+
+    nav button {
+      padding: 10px 20px;
+      background: #66bb6a;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    nav button:hover {
+      background: #43a047;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #2e7d32;
+      text-align: center;
+    }
+
+    .section {
+      margin-top: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .content-section {
+      background: #f9fff9;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .highlight {
+      color: #d50000;
+      font-weight: bold;
+    }
+
+    .shop-item, .doctor-item, .guide-item {
+      background: #fff;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .shop-item button, .doctor-item button {
+      background: #66bb6a;
+      border: none;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .search-box {
+      margin: 20px 0;
+      display: flex;
+      gap: 10px;
+    }
+
+    .search-box input {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .search-box button {
+      background: #64dd17;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>🌐 <b>Complete Health & Wellness Portal</b></header>
+
+<nav>
+  <button onclick="showSection('profile')">🏥 Health Profile</button>
+  <button onclick="showSection('medication')">💊 Medications</button>
+  <button onclick="showSection('appointment')">📅 Book Appointment</button>
+  <button onclick="showSection('video')">👨‍⚕ Video Consult</button>
+  <button onclick="showSection('pharmacy')">🛒 Pharmacy & Skincare</button>
+  <button onclick="showSection('guides')">📚 Health Guides</button>
+</nav>
+
+<div class="container">
+  <div id="profile" class="content-section hidden">
+    <h2>👤 Your Health Profile</h2>
+    <p><b>Enter your health details & view past consultations</b></p>
+    <label>Full Name</label>
+    <input type="text" placeholder="Enter your name">
+
+    <label>Age</label>
+    <input type="text" placeholder="Enter your age">
+
+    <label>Previous Consultations</label>
+    <textarea placeholder="Mention previous doctor visits or treatments"></textarea>
+  </div>
+
+  <div id="medication" class="content-section hidden">
+    <h2>💊 Manage Your Medications</h2>
+    <p><b>Upload medication details with images</b></p>
+    <label>Medication Name</label>
+    <input type="text" placeholder="Medicine name">
+
+    <label>Dosage Instructions</label>
+    <textarea placeholder="Dosage & timing"></textarea>
+
+    <label>Upload Photo of Medication</label>
+    <input type="file" accept="image/*">
+  </div>
+
+  <div id="appointment" class="content-section hidden">
+    <h2>📅 Book an Appointment</h2>
+    <p><b>Choose from top hospitals & doctors</b></p>
+    <div class="doctor-item">
+      <div><b>City Heart Hospital 💓</b><br>Cardiology Specialist<br>📞 +91-9876543210</div>
+      <button>Book Appointment</button>
+    </div>
+    <div class="doctor-item">
+      <div><b>Neuro Care Center 🧠</b><br>Neurologist Available<br>📞 +91-9123456780</div>
+      <button>Book Appointment</button>
+    </div>
+  </div>
+
+  <div id="video" class="content-section hidden">
+    <h2>👨‍⚕ Online Video Consultation</h2>
+    <p><b>Connect with doctors via video call with payment options</b></p>
+    <div class="doctor-item">
+      <div><b>Dr. Priya Sharma</b><br>General Physician 💊<br>Video Call Available - ₹500</div>
+      <button>Start Video Consult</button>
+    </div>
+    <div class="doctor-item">
+      <div><b>Dr. Rahul Mehta</b><br>Dermatologist 🌿<br>Video Call Available - ₹750</div>
+      <button>Start Video Consult</button>
+    </div>
+  </div>
+
+  <div id="pharmacy" class="content-section hidden">
+    <h2>🛒 Pharmacy & Skincare Essentials</h2>
+    <div class="shop-item">
+      <div><b>Paracetamol Tablets</b> - Fever Relief</div>
+      <button>Order Now</button>
+    </div>
+    <div class="shop-item">
+      <div><b>Headache Balm</b> - Herbal Pain Relief</div>
+      <button>Order Now</button>
+    </div>
+    <div class="shop-item">
+      <div><b>Moisturizer</b> - Skin Protection</div>
+      <button>Order Now</button>
+    </div>
+  </div>
+
+  <div id="guides" class="content-section hidden">
+    <h2>📚 Health Guides & Remedies</h2>
+    <p><b>Type a health issue to get remedies & precautions</b></p>
+    <div class="search-box">
+      <input type="text" id="searchGuide" placeholder="Search (e.g., Headache, Fever)">
+      <button onclick="searchGuides()">Search</button>
+    </div>
+    <div id="guideResults">
+      <div class="guide-item"><b>Fever:</b> Stay hydrated, eat light food, consult doctor if persists</div>
+      <div class="guide-item"><b>Headache:</b> Massage temples, rest, consult if severe</div>
+      <div class="guide-item"><b>Body Pain:</b> Gentle stretching, pain relief creams</div>
+      <div class="guide-item"><b>Skin Care:</b> Daily cleansing, moisturizing, sun protection</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  🔒 <b>Data Protected</b> | ❤ <b>Your Wellness First</b> | 📹 <b>Video Consultations Available</b> | 🛒 <b>Order Health Products</b>
+</footer>
+
+<script>
+  function showSection(sectionId) {
+    document.querySelectorAll('.content-section').forEach(s => s.classList.add('hidden'));
+    document.getElementById(sectionId).classList.remove('hidden');
+  }
+
+  function searchGuides() {
+    const keyword = document.getElementById('searchGuide').value.toLowerCase();
+    const results = document.getElementById('guideResults');
+    results.innerHTML = '';
+
+    if (keyword.includes('headache')) {
+      results.innerHTML += <div class='guide-item'><b>Headache:</b> Massage temples, rest, consult doctor if severe</div>;
+    }
+    if (keyword.includes('fever')) {
+      results.innerHTML += <div class='guide-item'><b>Fever:</b> Stay hydrated, light food, consult doctor if persists</div>;
+    }
+    if (keyword.includes('skin')) {
+      results.innerHTML += <div class='guide-item'><b>Skin Care:</b> Daily cleansing, moisturizing, sun protection</div>;
+    }
+    if (results.innerHTML === '') {
+      results.innerHTML = <div class='guide-item'>No specific guides found for "${keyword}". Try general terms like Fever, Headache.</div>;
+    }
+  }
+</script>
+
+</body>
+</html>
